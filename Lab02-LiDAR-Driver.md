@@ -1,6 +1,5 @@
-#[Lab02 LiDAR Driver](https://github.com/CPSinSYSU/SHCD2017/wiki/02_LiDAR-Driver) 
-##Run the project
-###Install dependencies
+## [Run the project](https://github.com/CPSinSYSU/SHCD2017/wiki/02_LiDAR-Driver)
+### Install dependencies
 * GLUT&OPENGL
 ```
 sudo apt -get install build- essential 
@@ -15,7 +14,7 @@ sudo apt-get install libglib2.0-dev
 ```
 
 
-###Build the project using CMake
+### Build the project using CMake
 ```
 cd ${your_project_directory}
 mkdir build
@@ -26,7 +25,7 @@ make install
 ```
 
 
-###Run
+### Run
 * Run 
 ```
 cd bin
