@@ -149,7 +149,7 @@ uint8_t show_state = SHOW_ALL_POINTS_ABOVE;
 4. 由于开始测量时箱子位于较远(>50m)位置，以此再去掉到雷达距离小于50m的点。
 |            关键代码            |            目标区域             |
 | :------------------------: | :-------------------------: |
-| ![](https://github.com/Luxiush/SHCD2017/blob/prj1lidar-G2/02%20lidar/wiki_img/filter_code.png) | ![](./img/target_range.png) |
+| ![](./img/filter_code.png) | ![](./img/target_range.png) |
 * 虽然说以上条件的范围还是挺宽，但是由于测量场地的空旷，在以上范围内探测到的点已经很少。完全可以逐一打印出来再做进一步处理。
 
 ### 运行截图
